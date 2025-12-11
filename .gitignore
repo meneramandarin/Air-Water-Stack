@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+*.bmp
+*.bin
+*.png
+images/
+frames1/
+cables/
+*.mp4
+*.avi
